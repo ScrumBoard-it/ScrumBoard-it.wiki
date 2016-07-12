@@ -21,4 +21,4 @@ Prepare you post-it on an A4 like displayed on the screen. Make sure you put in 
 When you have printed your tickets, click on ***the "Contracted" button***, to differenciate the printed tickets of the others. 
 
 ### Define templates
-You can choose between differents styles of impression for each ticket types. Click on the parameters button at the right of the home page and define wich style of post-it you want.*** The templates configuration will be saved in your account at the validation.***
+You can choose between differents styles of impression for each ticket types. Click on the parameters button at the right of the home page and define wich style of post-it you want. ***The templates configuration will be saved in your account at the validation.***
