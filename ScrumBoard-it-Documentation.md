@@ -1,6 +1,6 @@
 # Welcome to the ScrumBoard-it Web Application !
 
-## The application permit today to print tickets from the bugtrackers :
+## The application can print tickets from the bugtrackers :
 * Jira
 * GitHub
 
