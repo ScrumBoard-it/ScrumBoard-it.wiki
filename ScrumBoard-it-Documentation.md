@@ -31,5 +31,5 @@ You can choose between differents styles of impression for each ticket types. Cl
 You can change your password by clicking on your name at right-top, tab "Edite my profile". For safety, your older password is asked before saving the new one.
 
 ### Add and remove favorite projects
-You can add a project to your favorite by clicking on the star button after selection of a project. It will appear next at the top of the list.
+You can add a project to your favorite by clicking on the star button after selection of a project. It will appear at the top of the list.
 To remove a project of your favorite list, click on your name at right-top, tab "Edite my profile" > "Favorites". Uncheck the element(s) you want to remove and save.
