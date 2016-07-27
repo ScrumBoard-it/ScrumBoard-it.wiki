@@ -13,7 +13,7 @@ To connect to Github, no configuration is necessary.
 To connect to Jira, you have to give the parameters which own to yout Jira application. You need to specify the Jira url, and eventually the complexity field's name and the businness value field's name (contact your system support if you don't know).
 
 ### Connection to a bugtracker
-After login on to ScrumBoard-it, choose your bugtracker application and login you ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your url correctly.
+After login on to ScrumBoard-it, choose your bugtracker application and login ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your url correctly.
 
 ### Choose tickets
 At the home page, choose firstly the tickets's project you want to print. You can also specify the sprint (or milestone).
