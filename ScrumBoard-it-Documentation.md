@@ -23,7 +23,20 @@ When you see your tickets on the lists, do a right click on tickets you want to 
 Prepare you post-it on an A4 like displayed on the screen. Make sure you put in your printer your paper on the good direction. When everything is ready, print the internet page (it will display-off the post-it colors).
 When you have printed your tickets, click on ***the "Contracted" button***, to mark the previous tickets as printed. 
 
-## Specific details
+## GitHub syntaxes
+We have defined some specific syntaxes to allow ScrumBoard-it to interprete values and informations of a GitHub ticket. You can ignore it, but to use ScrumBoard-it maximally, we recommand to use it.
+### Labels
+Create this 3 labels in the repository : "User Story", "Subtask", "POC" and apply it to the tickets you want to be user stories, subtasks or proof of concept.
+Create a label "Printed" : it will add this label to the printed tickets.
+### Balises
+You can specify different values in your ticket, which will be save and display correctly. In the description, add values under this format :
+[field : value]
+the fields can be :
+* Technic complexity : CT (example : [CT:8] )
+* Businness value : BV (example : [BV:40] )
+* Time box : TB (example : [TB:16h] )
+
+## Other specific details
 ### Define templates
 You can choose between differents styles of impression for each ticket types. Click on the parameters button at the right of the home page and define wich style of post-it you want. ***The templates configuration will be saved in your account at the validation.***
 
