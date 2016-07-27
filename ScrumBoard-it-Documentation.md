@@ -13,7 +13,7 @@ To connect to Github, no configuration is necessary.
 To connect to Jira, you have to give the parameters which own to yout Jira application. You need to specify the Jira URL, and eventually the complexity field's name and the businness value field's name (contact your systems support).
 
 ### Connection to a bugtracker
-After login on to ScrumBoard-it, choose your bugtracker application and login ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your Jira URL correctly.
+After login on ScrumBoard-it, choose your bugtracker application and login ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your Jira URL correctly.
 
 ### Choose tickets
 At the home page, choose firstly the tickets's project you want to print. You can also specify the sprint (or milestone).
@@ -21,7 +21,7 @@ When you see your tickets on the lists, do a right click on tickets you want to 
 
 ### Print tickets
 Prepare you post-it on an A4 like displayed on the screen. Make sure you put in your printer your paper on the good direction. When everything is ready, print the internet page (it will display-off the post-it colors).
-When you have printed your tickets, click on ***the "Contracted" button***, to differenciate the printed tickets of the others. 
+When you have printed your tickets, click on ***the "Contracted" button***, to mark the previous tickets as printed. 
 
 ## Specific details
 ### Define templates
