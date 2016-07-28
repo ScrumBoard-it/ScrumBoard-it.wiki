@@ -10,6 +10,7 @@ Create a ScrumBoard-it account is necessary to use the application. It will allo
 
 ### Configure ScrumBoard-it
 To connect to Github, no configuration is necessary.
+
 To connect to Jira, you have to give the parameters which own to your Jira application. You need to specify the ***Jira URL***, the ***printed tag*** (default : "Post-it") and eventually the ***complexity field's name*** and the ***businness value field's name*** (contact your systems administrator).
 
 ### Connection to a bugtracker
