@@ -32,7 +32,7 @@ Create a label "Printed" : ScrumBoard-it will add this label to the printed tick
 You can specify different values in your ticket, which will be save and display correctly. In the ticket description, add values under this format :
 [field : value]
 the fields can be :
-* Technic complexity : CT (example : [CT:8] )
+* Technical complexity : CT (example : [CT:8] )
 * Businness value : BV (example : [BV:40] )
 * Time box : TB (example : [TB:16h] )
 
