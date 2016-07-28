@@ -5,7 +5,7 @@
 * GitHub
 
 ## Connection and configuration
-### Creation of an account
+### Create an account
 Create a ScrumBoard-it account is necessary to use the application. It will allow you to configure your own utilisation of ScrumBoard-it, don't worry we don't save sensitive informations. You will just need a ***username*** and a ***password***.
 
 ### Configure ScrumBoard-it
