@@ -13,7 +13,7 @@ To connect to Github, no configuration is necessary.
 
 To connect to Jira, you have to give the parameters which own to your Jira application. You need to specify the ***Jira URL***, the ***printed tag*** (default : "Post-it") and eventually the ***complexity field's name*** and the ***businness value field's name*** (contact your systems administrator).
 
-### Connection to a bugtracker
+### Connect to a bugtracker
 After login on ScrumBoard-it, choose your bugtracker application and login ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your Jira URL correctly.
 
 ## Using ScrumBoard-it
@@ -45,7 +45,7 @@ the fields can be :
 ### Define templates
 You can choose between differents styles of impression for each ticket types. Click on the parameters button at right of the home page and define which style of post-it you prefer. ***The templates configuration will be saved in your account.***
 
-### Change your password
+### Change password
 You can change your password by clicking on your name at right-top, tab "Edite my profile". For safety, your old password is asked before saving a new one.
 
 ### Add and remove favorite projects
