@@ -29,7 +29,9 @@ When you have printed your tickets, click on ***the "Contracted" button***, to m
 We have defined some specific syntaxes to allow ScrumBoard-it to interprete values and informations of a GitHub ticket. You can ignore it, but to use ScrumBoard-it maximally, we recommand to use it.
 ### Labels
 Create this 3 labels in the repository : ***"User Story"***, ***"Subtask"***, ***"POC"*** and apply it to the tickets you want to be user stories, subtasks or proofs of concept.
-Create a label "Printed" : ScrumBoard-it will add this label to the printed tickets.
+
+Create a label ***"Printed"*** : ScrumBoard-it will add this label to the printed tickets.
+
 ### Balises
 You can specify different values in your ticket, which will be save and display correctly. In the ticket description, add values under this format :
 [field : value]
