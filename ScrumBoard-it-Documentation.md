@@ -4,7 +4,7 @@
 * Jira
 * GitHub
 
-## Using ScrumBoard-it
+## Connection and configuration
 ### Creation of an account
 Create a ScrumBoard-it account is necessary to use the application. It will allow you to configure your own utilisation of ScrumBoard-it, don't worry we don't save sensitive informations. You will just need a ***username*** and a ***password***.
 
@@ -15,6 +15,7 @@ To connect to Jira, you have to give the parameters which own to your Jira appli
 ### Connection to a bugtracker
 After login on ScrumBoard-it, choose your bugtracker application and login ***with your bugtracker login informations***. If you can't connect to Jira, make sure you entered your Jira URL correctly.
 
+## Using ScrumBoard-it
 ### Choose tickets
 At the home page, choose firstly the tickets's project you want to print. You can also specify the sprint (or milestone).
 When you see your tickets on the lists, do a right click on tickets you want to print to add them to the printing list. Then click on ***the "Print" button***.
