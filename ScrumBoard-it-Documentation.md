@@ -29,7 +29,7 @@ We have defined some specific syntaxes to allow ScrumBoard-it to interprete valu
 Create this 3 labels in the repository : "User Story", "Subtask", "POC" and apply it to the tickets you want to be user stories, subtasks or proofs of concept.
 Create a label "Printed" : ScrumBoard-it will add this label to the printed tickets.
 ### Balises
-You can specify different values in your ticket, which will be save and display correctly. In the description, add values under this format :
+You can specify different values in your ticket, which will be save and display correctly. In the ticket description, add values under this format :
 [field : value]
 the fields can be :
 * Technic complexity : CT (example : [CT:8] )
@@ -38,10 +38,10 @@ the fields can be :
 
 ## Other specific details
 ### Define templates
-You can choose between differents styles of impression for each ticket types. Click on the parameters button at right of the home page and define wich style of post-it you want. ***The templates configuration will be saved in your account.***
+You can choose between differents styles of impression for each ticket types. Click on the parameters button at right of the home page and define which style of post-it you prefer. ***The templates configuration will be saved in your account.***
 
 ### Change your password
-You can change your password by clicking on your name at right-top, tab "Edite my profile". For safety, your older password is asked before saving a new one.
+You can change your password by clicking on your name at right-top, tab "Edite my profile". For safety, your old password is asked before saving a new one.
 
 ### Add and remove favorite projects
 You can add a project to your favorites by clicking on the star button after selection of a project. It will appear at the top of the list.
